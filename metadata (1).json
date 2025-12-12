@@ -1,0 +1,8 @@
+{
+  "name": "Painel Meraki - Otimização de Influenciadores",
+  "description": "Uma plataforma abrangente para gerenciar influenciadores, rastrear menções no Instagram/TikTok, otimizar campanhas e usar IA para criação de conteúdo.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
